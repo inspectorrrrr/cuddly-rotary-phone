@@ -1,0 +1,7 @@
+django>=6.0
+djangorestframework>=3.14
+psycopg2-binary>=2.9
+PyJWT>=2.8
+bcrypt>=4.1
+python-dotenv>=1.0
+drf-yasg>=1.21
